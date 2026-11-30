@@ -29,7 +29,7 @@ and from the works of A. A. Makarov and E. K. Kulikov; the list of sources linke
 
 ## Usage
 
-JDK 21 or newer is required. The dependency `io.github.egorkakulikov:minimal-splines:1.2.0` is published to GitHub Packages;
+JDK 21 or newer is required. The dependency `io.github.egorkakulikov:minimal-splines:1.2.1` is published to GitHub Packages;
 linear algebra is performed by the `io.github.egorkakulikov:numerical-core` library, which is resolved transitively from
 its own repository. Reading both repositories requires a token with the `read:packages` scope (`gpr.user` and `gpr.token`
 in `~/.gradle/gradle.properties`, or the corresponding environment variables):
@@ -62,5 +62,6 @@ documentation is built with `./gradlew dokkaHtml`.
 
 ## License
 
-The library is distributed under the Apache License 2.0; the copyright holder is Egor Konstantinovich Kulikov.
+The library is distributed under the Apache License 2.0.
+Copyright holder: Saint Petersburg State University; author: Egor Kulikov. Developed under Russian Science Foundation project No. 26-71-00004.
 The text of the license is in the `LICENSE` file, third-party component notices are in the `NOTICE` file.
